@@ -1,0 +1,6 @@
+Recordings are unmodified. File names, pinned source revisions and SHA-256 in adhan.json.
+https://github.com/ngensupp-cyber/Adhan-audio at 1c1233eddb975eb3b33975a48766cca2e31a8668
+Repository license Apache 2.0. Only abubakr_shatri.mp3 is bundled as adhan_local.mp3.
+https://github.com/IslamAlorabI/SalatTimes-MP3Adhan at 11f0393e9273733dd3bfd4405676c401a9de065b
+Optional downloads from publisher only. Publisher's statement from README.md follows.
+### A collection of MP3 files that can be used with the Islamic app

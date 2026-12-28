@@ -1,0 +1,5 @@
+Geographical names and city coordinates © GeoNames contributors.
+https://www.geonames.org/ · https://download.geonames.org/export/dump/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+IQRA selects settlements from cities500, adds Arabic and administrative names where available, and packages them by country and population. GeoNames does not endorse this application.

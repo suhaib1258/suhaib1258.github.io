@@ -1,0 +1,24 @@
+Offline district labels in Iqra
+===============================
+
+Administrative boundaries adapted from geoBoundaries gbOpen
+https://www.geoboundaries.org/ (Runfola et al., 2020, PLOS ONE,
+https://doi.org/10.1371/journal.pone.0231866).
+
+Iraq ADM2, 2021, IRQ-ADM2-34846034
+Iraq Central Statistics Office and OCHA Iraq
+https://data.humdata.org/dataset/iraq-admin-level-1-boundaries
+
+Egypt ADM2, 2020, EGY-ADM2-37247803
+OCHA ROMENA/HDX and Central Agency for Public Mobilization and Statistics (CAPMAS)
+https://data.humdata.org/dataset/egypt-administrative-boundaries-levels-0-3
+
+The source boundaries for both countries are licensed under CC BY 3.0 IGO.
+https://creativecommons.org/licenses/by/3.0/igo/
+The geoBoundaries compilation is available under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Changes in Iqra: selected Iraqi and Greater Cairo districts from the simplified
+snapshot, Arabic name translations, coordinate quantization and delta encoding.
+Snapshot and checksums are recorded in scripts/import-districts.py. Names and
+boundaries are approximate, may have changed, and do not imply endorsement.
