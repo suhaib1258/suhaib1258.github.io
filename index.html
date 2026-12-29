@@ -10,14 +10,24 @@
       content="اقرأ القرآن واستمع لتلاوته وتابع مواقيت الصلاة والقبلة وأذكار اليوم وخطتك الرمضانية دون حساب."
     />
     <link rel="icon" href="/icon.svg" />
-    <link rel="apple-touch-icon" href="/192.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="اقرأ" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preload" href="/fonts/content_naskh.ttf" as="font" type="font/ttf" crossorigin />
-    <script type="module" crossorigin src="/assets/index-C0Wn4Hnc.js"></script>
+    <script type="module" crossorigin src="/assets/index-lXcL1Rj7.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DrXChQuq.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="iqraBoot" style="text-align:center;padding-top:35vh" role="status">
+        <img src="/apple-touch-icon.png" alt="اقرأ" width="72" height="72" style="border-radius:16px" />
+        <div hidden id="launchRetry">تأخّر فتح التطبيق. <a href="/">إعادة المحاولة</a></div>
+      </div>
+    </div>
     <noscript>فعّل جافاسكربت لاستخدام اقرأ</noscript>
+    <script src="/launch.js" defer></script>
   </body>
 </html>
